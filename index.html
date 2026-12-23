@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nayara Mara Cosméticos</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b0457a">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+  body{background:#fdf6f9;color:#333}
+  header{background:#b0457a;color:#fff;text-align:center;padding:20px}
+  header img{max-height:80px;display:block;margin:0 auto 8px}
+  #busca{width:90%;max-width:500px;margin:15px auto;display:block;padding:12px;border:1px solid #ccc;border-radius:25px;font-size:16px}
+  #filtros{text-align:center;margin-bottom:10px}
+  #filtros button{border:1px solid #b0457a;background:#fff;color:#b0457a;padding:8px 14px;margin:4px;border-radius:20px;cursor:pointer}
+  #filtros button.ativo{background:#b0457a;color:#fff}
+  #lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:15px;padding:15px;max-width:1100px;margin:auto}
+  .card{background:#fff;border-radius:12px;box-shadow:0 2px 6px #0002;padding:10px;text-align:center}
+  .card img{width:100%;height:150px;object-fit:contain}
+  .card h3{font-size:15px;margin:8px 0}
+  .preco{color:#b0457a;font-weight:bold;font-size:18px}
+  .card button{margin-top:8px;width:100%;padding:8px;border:none;border-radius:8px;cursor:pointer}
+  .info{background:#eee}
+  .add{background:#25d366;color:#fff}
+  #carrinho{position:fixed;bottom:20px;right:20px;background:#25d366;color:#fff;border:none;border-radius:30px;padding:15px 20px;font-size:16px;cursor:pointer;box-shadow:0 3px 8px #0004}
+  #modal{display:none;position:fixed;inset:0;background:#0008;align-items:center;justify-content:center;padding:15px}
+  #modal div{background:#fff;border-radius:12px;padding:20px;max-width:500px;max-height:80vh;overflow:auto;white-space:pre-line}
+  #modal button{margin-top:15px;padding:10px 20px;background:#b0457a;color:#fff;border:none;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.png" alt="" onerror="this.style.display='none'">
+  <h1>Nayara Mara Cosméticos</h1>
+</header>
+<input id="busca" placeholder="🔍 Buscar produto...">
+<div id="filtros"></div>
+<div id="lista"></div>
+<button id="carrinho">🛒 Pedido (0)</button>
+<div id="modal"><div><p id="modalTexto"></p><button onclick="fecharModal()">Fechar</button></div></div>
+<script src="produtos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
