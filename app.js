@@ -14,7 +14,7 @@ function mostrar() {
     .filter(p => (filtro === "Todas" || p.marca === filtro) && p.nome.toLowerCase().includes(t))
     .map(p => `
       <div class="card">
-        <img src="img/${p.id}.png" alt="${p.nome}" onerror="this.src='logo.png'">
+        <img src="img/${p.id}.png" alt="${p.nome}" onerror="this.onerror=null;this.src='logo.png'">
         <h3>${p.nome}</h3>
         <div class="preco">${fmt(p.preco)}</div>
         <button class="info" onclick="abrirInfo('${p.id}')">ℹ️ Detalhes</button>
