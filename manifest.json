@@ -1,0 +1,9 @@
+{
+  "name": "Nayara Mara Cosméticos",
+  "short_name": "Nayara Mara",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fdf6f9",
+  "theme_color": "#b0457a",
+  "icons": [{ "src": "logo.png", "sizes": "512x512", "type": "image/png" }]
+}
